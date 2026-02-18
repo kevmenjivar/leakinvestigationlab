@@ -1,0 +1,142 @@
+{
+  "design_system": {
+    "identity": {
+      "name": "LIL - Leak Investigation Laboratories",
+      "tone": "Technical, Precise, Authoritative, Swiss-Industrial",
+      "style_archetype": "Swiss & High-Contrast",
+      "description": "A high-precision engineering firm. Design should feel like a technical manual came to life—clean, organized, and devoid of fluff."
+    },
+    "typography": {
+      "font_family": {
+        "headings": "Barlow, sans-serif",
+        "body": "Public Sans, sans-serif",
+        "mono": "JetBrains Mono, monospace"
+      },
+      "scale": {
+        "h1": "text-5xl md:text-7xl font-bold tracking-tight uppercase leading-[0.9]",
+        "h2": "text-3xl md:text-5xl font-semibold tracking-tight uppercase",
+        "h3": "text-xl md:text-2xl font-medium tracking-normal",
+        "body": "text-base md:text-lg leading-relaxed text-slate-600",
+        "caption": "text-xs font-mono uppercase tracking-widest text-slate-400"
+      }
+    },
+    "colors": {
+      "palette": {
+        "primary": {
+          "DEFAULT": "#0F172A",
+          "foreground": "#F8FAFC",
+          "hover": "#1E293B"
+        },
+        "secondary": {
+          "DEFAULT": "#F1F5F9",
+          "foreground": "#0F172A"
+        },
+        "accent": {
+          "DEFAULT": "#0EA5E9",
+          "foreground": "#FFFFFF",
+          "description": "Use sparingly for active states or critical alerts. A precise 'Science Blue'."
+        },
+        "background": "#FFFFFF",
+        "surface": "#F8FAFC",
+        "border": "#E2E8F0"
+      },
+      "usage": {
+        "gradients": "None. Use solid blocks of color.",
+        "transparency": "Avoid generic alpha. Use solid backgrounds or high-blur glass (backdrop-blur-xl bg-white/80) only for sticky nav."
+      }
+    },
+    "layout": {
+      "grid_system": "12-column grid with gap-4 md:gap-8. Use 'grid-cols-1 md:grid-cols-12'.",
+      "spacing": {
+        "section_padding": "py-20 md:py-32",
+        "container_padding": "px-6 md:px-12 lg:px-24",
+        "element_gap": "gap-8"
+      },
+      "containers": {
+        "max_width": "max-w-[1800px] mx-auto",
+        "border_radius": "rounded-none md:rounded-sm",
+        "card_style": "border border-slate-200 bg-white hover:border-slate-900 transition-colors duration-300"
+      }
+    },
+    "components": {
+      "buttons": {
+        "primary": "bg-primary text-primary-foreground h-12 px-8 rounded-none font-medium uppercase tracking-wider hover:bg-primary/90",
+        "secondary": "bg-white border border-slate-200 text-slate-900 h-12 px-8 rounded-none hover:bg-slate-50 uppercase tracking-wider",
+        "ghost": "text-slate-600 hover:text-slate-900 hover:bg-slate-100 rounded-none uppercase tracking-wider"
+      },
+      "cards": {
+        "service_card": "group relative h-full bg-slate-50 border border-slate-100 p-8 hover:bg-white hover:border-slate-900 transition-all duration-300 overflow-hidden",
+        "stat_card": "flex flex-col justify-between border-l border-slate-200 p-8"
+      },
+      "inputs": {
+        "style": "h-12 rounded-none border-slate-200 focus:border-slate-900 focus:ring-0 bg-transparent"
+      }
+    },
+    "motion": {
+      "library": "framer-motion",
+      "defaults": {
+        "duration": 0.4,
+        "ease": "[0.25, 0.4, 0.25, 1]",
+        "stagger": 0.1
+      },
+      "interactions": {
+        "hover_lift": "hover:-translate-y-1 transition-transform duration-300",
+        "text_reveal": "overflow-hidden"
+      }
+    },
+    "assets": {
+      "image_urls": {
+        "hero": "https://images.unsplash.com/photo-1769040345225-a11a08a21cf0",
+        "about_team": "https://images.pexels.com/photos/8482865/pexels-photo-8482865.jpeg",
+        "services": {
+            "field_testing": "https://images.unsplash.com/photo-1765378025255-5c2ff04563f4",
+            "lab_testing": "https://images.pexels.com/photos/8442376/pexels-photo-8442376.jpeg",
+            "electronic_leak": "https://images.unsplash.com/photo-1769040344728-9c54069d9126",
+            "roofing": "https://images.unsplash.com/photo-1765202709630-e981ecc6bb2a",
+            "consulting": "https://images.pexels.com/photos/8470035/pexels-photo-8470035.jpeg"
+        },
+        "projects": [
+            "https://images.unsplash.com/photo-1769040345225-a11a08a21cf0",
+            "https://images.unsplash.com/photo-1765202709630-e981ecc6bb2a",
+            "https://images.unsplash.com/photo-1769040344728-9c54069d9126",
+            "https://images.pexels.com/photos/2879092/pexels-photo-2879092.jpeg"
+        ]
+      },
+      "icons": "lucide-react"
+    }
+  },
+  "pages": {
+    "home": {
+      "sections": ["Hero", "Stats", "ServicesPreview", "WhoWeHelp", "Process", "CTA"],
+      "layout": "Grid-heavy, ample whitespace, strict alignment."
+    },
+    "services": {
+      "layout": "Bento Grid for overview, detailed text-heavy technical pages for individual services.",
+      "features": ["Technical Specifications Table", "Methodology Steps", "Standards Compliance Badge"]
+    },
+    "contact": {
+        "features": ["File Upload for Plans", "Map Integration (Visual only)", "Direct Contact Grid"]
+    }
+  },
+  "instructions_to_main_agent": {
+    "general": [
+      "Use 'Barlow' from Google Fonts for all headings. Import it in index.css.",
+      "Use 'Public Sans' for all body text. Import it.",
+      "Do NOT use rounded corners greater than 'rounded-sm' (2px). We want sharp, industrial edges.",
+      "Use 1px borders everywhere to define structure. 'border-slate-200'.",
+      "Ensure High Contrast. Text must be readable.",
+      "No gradients. Flat colors only.",
+      "Use 'sonner' for toast notifications."
+    ],
+    "components": [
+      "Use Shadcn UI for complex interactions (Accordion, Forms, Dialogs).",
+      "Customize Shadcn components to remove 'rounded-md' and replace with 'rounded-none' or 'rounded-sm'.",
+      "Use 'lucide-react' for icons. Stroke width should be 1.5px (thin/technical)."
+    ]
+  },
+  "universal_guidelines": {
+    "do_not_use": ["gradients for text", "drop shadows (use borders instead)", "rounded-xl or rounded-2xl"],
+    "accessibility": "Ensure all text has sufficient contrast ratio (4.5:1).",
+    "responsive": "Mobile first. Stack grids on mobile, expand to 12-col on desktop."
+  }
+}
