@@ -326,7 +326,7 @@ export default function Contact() {
                     <div>
                       <p className="text-xs font-bold uppercase tracking-widest text-slate-500 font-barlow mb-1">Office</p>
                       <p className="text-sm text-slate-700 leading-relaxed">
-                        Address to be provided<br />United States
+                        22820 I-45 N. Ste. 7F<br />Spring, Texas 77373
                       </p>
                     </div>
                   </div>

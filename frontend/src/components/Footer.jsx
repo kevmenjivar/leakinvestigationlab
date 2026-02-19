@@ -88,13 +88,13 @@ const Footer = () => (
             <li className="flex items-start gap-3">
               <MapPin size={14} className="text-sky-400 mt-0.5 flex-shrink-0" strokeWidth={1.5} />
               <span className="text-sm text-slate-400 leading-relaxed">
-                Address to be provided<br />United States
+                22820 I-45 N. Ste. 7F<br />Spring, Texas 77373
               </span>
             </li>
             <li className="flex items-center gap-3">
               <Phone size={14} className="text-sky-400 flex-shrink-0" strokeWidth={1.5} />
-              <a href="tel:+10000000000" className="text-sm text-slate-400 hover:text-white transition-colors">
-                +1 (000) 000-0000
+              <a href="tel:+12817195013" className="text-sm text-slate-400 hover:text-white transition-colors">
+                (281) 719-5013
               </a>
             </li>
             <li className="flex items-center gap-3">
