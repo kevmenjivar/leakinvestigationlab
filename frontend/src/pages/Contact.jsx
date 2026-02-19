@@ -336,8 +336,8 @@ export default function Contact() {
                     </div>
                     <div>
                       <p className="text-xs font-bold uppercase tracking-widest text-slate-500 font-barlow mb-1">Phone</p>
-                      <a href="tel:+10000000000" className="text-sm text-slate-700 hover:text-sky-500 transition-colors" data-testid="contact-phone-link">
-                        +1 (000) 000-0000
+                      <a href="tel:+12817195013" className="text-sm text-slate-700 hover:text-sky-500 transition-colors" data-testid="contact-phone-link">
+                        (281) 719-5013
                       </a>
                     </div>
                   </div>
